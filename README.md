@@ -14,4 +14,5 @@ Hangzhou Normal University · Computer Science · LLM Inference & C++ Developmen
 
 ## 🏅 competition
 
-**Bronze medal at the ICPC Nanjing Regional** and **silver medal at the Zhejiang Provincial Collegiate Programming Contest**.
+**Bronze medal at the ICPC Nanjing Regional**
+**silver medal at the ZJCPC**
